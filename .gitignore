@@ -1,0 +1,7 @@
+build/
+bin/
+obj/
+QR_Codes/
+__pycache__/
+*.pyc
+*.o
