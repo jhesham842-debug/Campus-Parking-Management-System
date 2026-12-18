@@ -1,0 +1,179 @@
+{
+  "complaints": [],
+  "counters": {
+    "complaint": 0,
+    "fine": 0,
+    "permit": 0,
+    "violation": 0
+  },
+  "fines": [],
+  "parkingSpaces": [
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-01",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-01",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-02",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-02",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-03",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-03",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-04",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-04",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-05",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-05",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-06",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-06",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-07",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-07",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-08",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-08",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-09",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-09",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-ST-10",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "ST-10",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STUDENT"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-SF-01",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "SF-01",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STAFF"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-SF-02",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "SF-02",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STAFF"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-SF-03",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "SF-03",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STAFF"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-SF-04",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "SF-04",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STAFF"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-SF-05",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "SF-05",
+      "status": "AVAILABLE",
+      "zoneId": "Z-STAFF"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-V-01",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "V-01",
+      "status": "AVAILABLE",
+      "zoneId": "Z-VISITOR"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-V-02",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "V-02",
+      "status": "AVAILABLE",
+      "zoneId": "Z-VISITOR"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-V-03",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "V-03",
+      "status": "AVAILABLE",
+      "zoneId": "Z-VISITOR"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-V-04",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "V-04",
+      "status": "AVAILABLE",
+      "zoneId": "Z-VISITOR"
+    },
+    {
+      "lastUpdated": 1797634256,
+      "sensorId": "SEN-V-05",
+      "sensorStatus": "ACTIVE",
+      "spaceId": "V-05",
+      "status": "AVAILABLE",
+      "zoneId": "Z-VISITOR"
+    }
+  ],
+  "permits": [],
+  "qrSecret": "be5e00bc5914d12f6fea4c0c3285e7d115fa920d404e99f3ada5cbb47584132b",
+  "staff": [],
+  "users": [],
+  "vehicles": [],
+  "version": 1,
+  "violations": []
+}

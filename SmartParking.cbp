@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="SmartParking" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/SmartParking" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+		</Build>
+		<Linker>
+			<Add option="-pthread" />
+		</Linker>
+		<Compiler>
+			<Add option="-pthread" />
+			<Add option="-Wall" />
+			<Add option="-std=c++17" />
+			<Add directory="src" />
+			<Add directory="third_party/json" />
+		</Compiler>
+		<Unit filename="src/AccessVerificationSystem.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/AccessVerificationSystem.h" />
+		<Unit filename="src/QrSigner.h" />
+		<Unit filename="src/AccountLinks.h" />
+		<Unit filename="src/Complaint.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Complaint.h" />
+		<Unit filename="src/ComplaintController.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ComplaintController.h" />
+		<Unit filename="src/ComplaintManager.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ComplaintManager.h" />
+		<Unit filename="src/Enums.h" />
+		<Unit filename="src/Fine.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Fine.h" />
+		<Unit filename="src/Parking.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Parking.h" />
+		<Unit filename="src/ParkingController.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ParkingController.h" />
+		<Unit filename="src/ParkingManager.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ParkingManager.h" />
+		<Unit filename="src/ParkingPolicy.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ParkingPolicy.h" />
+		<Unit filename="src/ParkingReport.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ParkingReport.h" />
+		<Unit filename="src/Permit.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Permit.h" />
+		<Unit filename="src/PermitController.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/PermitController.h" />
+		<Unit filename="src/PermitManager.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/PermitManager.h" />
+		<Unit filename="src/SecurityController.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/SecurityController.h" />
+		<Unit filename="src/SecurityPersonnel.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/SecurityPersonnel.h" />
+		<Unit filename="src/StaffManager.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/StaffManager.h" />
+		<Unit filename="src/Staff.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Staff.h" />
+		<Unit filename="src/User.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/User.h" />
+		<Unit filename="src/UserController.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/UserController.h" />
+		<Unit filename="src/UserManager.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/UserManager.h" />
+		<Unit filename="src/UserTypes.h" />
+		<Unit filename="src/Messages.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Messages.h" />
+		<Unit filename="src/RegistrationData.h" />
+		<Unit filename="src/Validation.h" />
+		<Unit filename="src/Vehicle.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Vehicle.h" />
+		<Unit filename="src/VehicleController.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/VehicleController.h" />
+		<Unit filename="src/VehicleManager.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/VehicleManager.h" />
+		<Unit filename="src/Violation.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Violation.h" />
+		<Unit filename="src/ViewHelpers.h" />
+		<Unit filename="src/ViolationController.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ViolationController.h" />
+		<Unit filename="src/ViolationManager.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/ViolationManager.h" />
+		<Unit filename="src/IDataStorage.h" />
+		<Unit filename="src/JsonStorage.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/JsonStorage.h" />
+		<Unit filename="src/MainView.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/MainView.h" />
+		<Unit filename="src/UserView.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/UserView.h" />
+		<Unit filename="src/AdministratorView.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/AdministratorView.h" />
+		<Unit filename="src/SecurityView.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/SecurityView.h" />
+		<Unit filename="src/main.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>
